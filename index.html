@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfectly Centered Lottie Animation</title>
+
+    <style>
+        html, body {
+            height: 100%; /* Makes the html and body elements fill the full screen height */
+            margin: 0;   /* Removes default browser margin */
+            background-color: yellow; /* Changed background to yellow */
+        }
+        body {
+            /* These three lines are the magic for centering */
+            display: flex;
+            justify-content: center; /* Centers horizontally */
+            align-items: center;     /* Centers vertically */
+        }
+    </style>
+
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+</head>
+<body>
+
+    <!-- Note: I removed the h1 tag for this example to keep it clean, but you could 
+         wrap the h1 and the animation in a div and center that div instead. -->
+
+    <dotlottie-wc 
+        src="https://lottie.host/24e1c3b5-a8c9-426c-9e79-d386d3815f42/KRfByimX8C.lottie" 
+        style="width: 300px; height: 300px;" 
+        speed="1" 
+        autoplay 
+        loop>
+    </dotlottie-wc>
+
+     <dotlottie-wc 
+         src="https://lottie.host/24e1c3b5-a8c9-426c-9e79-d386d3815f42/KRfByimX8C.lottie" 
+         style="width: 300px; height: 300px;" 
+         speed="1" 
+        autoplay 
+        loop>
+     </dotlottie-wc>
+
+    <!-- Registration Button -->
+    <div style="margin-top: 20px; text-align: center;">
+        <button onclick="goToRegistration()" style="
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        " onmouseover="this.style.backgroundColor='#45a049'" onmouseout="this.style.backgroundColor='#4CAF50'">
+            Go to Registration
+        </button>
+    </div>
+
+    <script>
+        function goToRegistration() {
+            window.location.href = 'registration.html';
+        }
+    </script>
+</body>
+</html>
